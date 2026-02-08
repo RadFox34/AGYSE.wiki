@@ -1,0 +1,7 @@
+"Get N or Get Out"
+
+The Nintendo 64 was Nintendo's major jump into the world of 3D gaming. Unfortunately it was a bit of a rocky jump for them. Due to delays, the Playstation got to have two years on the market. Not only that, but third party developers massively preferred developing for the PS1! The N64 was technically a more powerful and capable system, but the fact the system still relied on cartridges when CDs could hold so much more information like full motion video and orchestrated soundtracks meant they just didn't want to bother with the Nintendo 64. However the N64 still had a strong edge over the PS1, developers that knew what they were doing. The PS1 had some hits early on, but it was clear a lot of devs just didn't know how to make a 3D video game with a functioning camera and controls. Yet Nintendo somehow were already experts on the medium, including an analog stick on the controller allowing for full 360 degrees of movement! A couple extremely important games would release that would shape the way video games would be played forever.
+
+## Emulators
+
+Unfortunately, Nintendo 64 emulation has been in a sorta rough place for years. Project64 used to be the best option for a long time, but most of the time it heavily relied on plugins made by other developers and a lot of configuring for specific games. 
