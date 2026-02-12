@@ -4,11 +4,11 @@ The Nintendo 64 was Nintendo's major jump into the world of 3D gaming. Unfortuna
 
 ## Emulators
 
-# PC
+### PC
 
 * ⭐ [Rosalie's Mupen GUI](https://github.com/Rosalie241/RMG) - A GUI for the classic Mupen64 emulator. Will run most of your games well with some caveats. Some games will have graphical issues and you will have to mess with the built in plugins to fix them. (I've had Kirby 64 not display my health bar until I did these fixes) but most games I tried had zero issues. Most user friendly N64 emulator available.
 
-# Mobile
+### Mobile
 
 * Retroarch
 
