@@ -37,3 +37,7 @@ The direct follow up to Ocarina of Time made in only a year. Majora's Mask is fu
 
 This game would receive a remake on the Nintendo 3DS as Majora's Mask 3D. Unlike the OOT remake, I would highly recommend against playing this remake. The new visuals look nice, but completely change the dark and twisted tone of a lot of original scenes. They also just make a handful of changes that just make the overall experience worse, most infamously is the swimming is massively nerfed for no reason. Avoid this remake.
 
+
+* 💎 Chameleon Twist ([gameplay](https://www.youtube.com/watch?v=KGT_JS0BRuE))
+
+A really well done charming platformer. Using the sticky mechanics of a chameleon's tongue to pull yourself and swing around levels! The game's biggest sin is that it has only six levels (two of which are optional!) but in this game's incredibly short length it'll surprise you with inventive clever level design. 
