@@ -28,4 +28,4 @@ This game would feature a very well done fanmade remake under the name "Black Me
 
 Also I feel it's worth bringing up, Sven Co-op is a multiplayer mod for Half-Life 1's campaign free to download on Steam. If you've played Half-Life before, I highly recommend checking this out with a friend or two to revisit the game in a very goofy fun way.
 
-* ⭐ Half-Life 2
+* ⭐ Half-Life 2 ([gameplay](https://www.youtube.com/watch?v=OUnR0ZCwSLk))
