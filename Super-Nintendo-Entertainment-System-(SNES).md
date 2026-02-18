@@ -41,3 +41,7 @@ Okay I know this looks and sounds weird but trust me. This is a pretty solid lit
 
 I suppose this isn't really a video game but more of an art tool, but it's still worth your time! This will absolutely be one of the most charming art programs you'll ever interact with, up there with Kidpix pretty much. The amount of goofy little details in the menus, bonus features like making music, coloring pages, pixel art stamps, basic animations, all the goofy different ways you can just erase a drawing. Even if you're not much of an artist it's still so incredibly fun to just move your mouse around and make a goofy little picture in this game.
 
+This game is available on Nintendo Switch online.
+
+* ⭐ Earthbound ([gameplay](https://www.youtube.com/watch?v=mPWlDqkQIeY))
+
