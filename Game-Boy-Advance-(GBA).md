@@ -17,8 +17,18 @@ The Game Boy Advance was Nintendo's first big leap in portable technology. Games
 
 ## Games
 
-* ⭐ Mother 3
+* ⭐ Mother 3 ([gameplay](https://www.youtube.com/watch?v=4JmsPReQZNg))
 
 The sequel to 1994's Earthbound spent a long cycle of development hell, not releasing until 2006! It was well worth it though, as this game is revered as one of the best RPGs of all time. A tragic mature story of loss, grief, and guilt, yet still pushed along with brilliant charming humor.
 
 This game was only released in Japan. The lovingly made Mother 3 Fan Translation can be found [here](https://mother3.fobby.net/).
+
+* Wario Land 4 ([gameplay](https://www.youtube.com/watch?v=binx1khmAaE))
+
+* Advance Wars ([gameplay](https://www.youtube.com/watch?v=hNA9mIhlTqo))
+
+* Golden Sun ([gameplay](https://www.youtube.com/watch?v=9IBNwPXYClk))
+
+* Pokemon Pinball: Ruby & Sapphire ([gameplay](https://www.youtube.com/watch?v=jXd5x7BUGFE))
+
+This seems like a silly recommendation, but this game is genuinely one of the best spinoffs the Pokemon franchise would receive. The clever ways they adapt the mechanics of exploring a Pokemon region and filling out a Pokedex into a pinball game are incredibly well done. This remains to be a very addictive classic.
