@@ -36,3 +36,9 @@ This game uses the touch screen for several required minigames. It may be diffic
 * The World Ends With You ([gameplay](https://www.youtube.com/watch?v=CRYQg_qMt3s))
 
 * 💎 Solatorobo: Red The Hunter ([gameplay](https://www.youtube.com/watch?v=U-mqtjXhN1I))
+
+* Pheonix Wright: Ace Attorney ([gameplay](https://www.youtube.com/watch?v=w2qMnUJLLzQ))
+
+This game heavily uses the touch screen, but as it's a point and click adventure game you can play with a mouse with no issue.
+
+This game would be part of the Phoenix Wright: Ace Attorney Trilogy collection available on all modern platforms. An ideal way to experience this game.
