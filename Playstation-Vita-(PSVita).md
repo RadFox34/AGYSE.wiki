@@ -26,3 +26,5 @@ This game would receive a rerelease on all modern platforms. I would recommend s
 * Gravity Rush ([gameplay](https://www.youtube.com/watch?v=fg9DL9N5u_Q))
 
 An absolute visual treat for the eyes. In this game you have the powers to shift your gravity pull in any direction and you can explore a whole city and fight enemies in inventive ways. The storytelling in this game is admittedly strange and confusing, but the gameplay is top notch. Featuring some of the most well designed gravity manipulation gameplay I've ever seen in a game. (That sounds weird and niche, but I've seen a lot of games try to do the same thing but nowhere near as well.) 
+
+This game would receive a remaster on PS4 with colorful improved graphics, and improved controls. An ideal way to play, although physical copies are extremely rare and you're best buying it digital.
