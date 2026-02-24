@@ -20,12 +20,14 @@ I would not recommend actually using this emulator, just use Duckstation. Howeve
 
 ### Games
 
-* ⭐ Metal Gear Solid [Gameplay](https://www.youtube.com/watch?v=uaIUpXZnqPU)
+* ⭐ Metal Gear Solid ([Gameplay](https://www.youtube.com/watch?v=uaIUpXZnqPU))
 
-* ⭐ Resident Evil [Gameplay](https://www.youtube.com/watch?v=sTzV88Ug7jY)
+* ⭐ Resident Evil ([Gameplay](https://www.youtube.com/watch?v=sTzV88Ug7jY))
 
-* ⭐ Final Fantasy VII [Gameplay](https://www.youtube.com/watch?v=BOUMiEbkZUM)
+* ⭐ Final Fantasy VII ([Gameplay](https://www.youtube.com/watch?v=BOUMiEbkZUM))
 
-* Vib Ribbon [Gameplay](https://www.youtube.com/watch?v=sshiM6h4sg0)
+* ⭐Castlevania: Symphony of the Night ([Gameplay](https://www.youtube.com/watch?v=5HnhPNS0rqM))
+
+* Vib Ribbon ([Gameplay](https://www.youtube.com/watch?v=sshiM6h4sg0))
 
 In the late 90s we saw the budding genre of rhythm games starting to grow and blossom into some fun little games. This was the era with Dance Dance Revolution, Parappa the Rapper, and this quirky little game Vib Ribbon. It's very short, featuring only six songs. Yet everything this game presents you with is incredibly charming and memorable. From the unique black and white wireframe look, to the really strange cool soundtrack, and inventive gameplay. Worth your time if you love rhythm games and wanna try somethin just a little different.
