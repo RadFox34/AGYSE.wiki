@@ -110,4 +110,42 @@ A frontent similar to Fightcade but built for Duckstation and Flycast.
 
 ### Server Revivals
 
+I mentioned a ton of solutions for bringing the local multiplayer experience online, but what if a game already had online multiplayer? Technically we saw online multiplayer for video games as early as the [fourth generation of consoles](https://en.wikipedia.org/wiki/XBAND) but it wasn't really popularized until the sixth or seventh generations with services like Nintendo Wi-Fi Connection, Xbox Live, and Playstation Network. We have seen emulators with the capability of connecting to official servers (Cemu used to have an option to connect to Nintendo's official Wii U servers) but with the warning there was a high risk of getting banned. However, what about when these servers eventually shut down for one reason or another? Well thankfully fans have taken on the challenge of reviving the servers for their favorite games, and these are a few projects worth looking into.
+
+* [Wiimfii](https://wiimmfi.de/) ([supported games](https://wiimmfi.de/stat?m=25)) - Wii and DS
+A service aiming to revive the Nintendo Wi-fi Connection servers. Most popular games (Pokemon, Mario Kart) fully work, but many niche games also work again. 
+
+You can connect for DS games using MelonDS by following [this guide](https://melonds.kuribo64.net/board/thread.php?id=285) but can be an unstable experience due to the DS requiring little to no latency.
+
+You can connect for Wii games using Dolphin by following [this guide](https://wiimmfi.de/patcher/dolphin). Note that this will require you to dump the NAND from an actual Wii or Wii U.
+
+* [Pretendo Network](https://pretendo.network/) ([supported games](https://pretendo.network/progress)) - Wii U and 3DS
+
+A service aiming to revive the Nintendo Network servers. Only a small fraction of games will work, games listed as fully playable include Ironfall Invasion and Kid Icarus Uprising. However they do also have Mario Kart 8, Mario Kart 7, Super Mario Maker, Splatoon, and several others playable.
+
+You can connect for Wii U games using Cemu by following [this guide](https://pretendo.network/docs/install/cemu). Note that dumping account data made on a real Wii U is required.
+
+No 3DS emulators currently support connecting to Pretendo Network.
+
+* [Level256](https://level256.mods.jp/) ([supported games](https://level256.mods.jp/progress)) - 3DS
+
+A service aiming to revive Nintendo Network servers for 3DS games. Currently has all Yo-kai Watch games fully functional, as well as Animal Crossing New Leaf and Monster Hunter XX. 
+
+No 3DS emulators currently support connecting to Level256.
+
+* [RPCN](https://wiki.rpcs3.net/index.php?title=Help:Netplay) ([compatibility](https://wiki.rpcs3.net/index.php?title=RPCN_Compatibility_List)) - PS3
+
+A service built into RPCS3 allowing p2p online multiplayer to work.
+
+* [LBP Beacon](https://www.lbpunion.com/) - PS3, PSVita
+
+A server aiming to revive online for LittleBigPlanet 2 and LittleBigPlanet PSVita.
+
+You can connect for LittleBigPlanet 2 using RPCS3 by following [this guide](https://www.lbpunion.com/post/how-to-play-littlebigplanet-online-with-rpcs3-patching-guide/). Note that you can play with friends and explore and upload custom levels. Playing with randoms is not supported due to the game's security vulnerabilities, this includes Dive In.
+
+* [dreamcast live](https://dreamcastlive.net/) ([supported games](https://dreamcastlive.net/games/)) - Dreamcast
+
+A service built into Flycast aiming to revive the Dreamcast online servers.
+
+
 ## Improvement Hacks
