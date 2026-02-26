@@ -7,7 +7,7 @@ Released in 2011, the PSVita was Sony's ambitious little handheld that never got
 
 ### PC: 
 
-* [Vita3k](https://vita3k.org/) Interestingly the only PSVita publicly available. It has a fun UI that's faith to the PSVita's home menu, but in my experience getting it to run Gravity Rush it can be buggy and have major graphical issues. It's really your only option so YMMV.
+* [Vita3k](https://vita3k.org/) Interestingly the only PSVita publicly available. It has a fun UI that's faithful to the PSVita's home menu, but in my experience getting it to run Gravity Rush it can be buggy and have major graphical issues. It's really your only option so YMMV.
 
 ### Mobile: 
 
