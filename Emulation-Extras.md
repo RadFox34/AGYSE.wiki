@@ -59,12 +59,55 @@ See Retroarch page for more details.
 
 ## Online Multiplayer
 
-Emulation has even made multiplayer so much more accessible for many classic games! Sure local multiplayer emulation will be a given for any emulator, but what if you have a friend who lives on the other side of the world? Well there's solutions available for you! 
+Emulation has even made multiplayer so much more accessible for many classic games! Sure local multiplayer emulation will be a given for any emulator, but what if you have a friend who lives on the other side of the world? Well there's a few different solutions available to try!
 
-* [Parsec](https://parsec.app/)
+### Game Streaming.
 
-A software not specifically made with emulation in mind, but works wonders for it. This allows you to stream your PC to another friend's device over the internet, allowing them to play with you as if you were in a room together! I've tested this with many friends that live varying distances from me with various different emulators. As long as both parties have a good stable internet connection, both parties will be able to play together with little input lag. 
+* ⭐ [Parsec](https://parsec.app/)
 
+The ideal solution for streaming games to do local multiplayer. I've tested this software across many games and many emulators, with several friends that live around the world and it's been consistently a solid experience. Even supports connecting groups of players to one host, although that's when it can get finnicky.
 
+* [Steam Remote Play](https://store.steampowered.com/remoteplay#together)
+
+Unfortunately not as versatile as Parsec, as it only works for Steam games. I've had decent results using it with someone in the same country, but a mixed bag otherwise. Stick to Parsec unless you really want to play something Retroarch together but don't want to install extra software.
+
+### Netplay
+
+Many great emulators will feature built in netplay support allowing you to connect with other users. It's not perfect and desyncs can happen, but they can be pretty impressive as well. Often they might require the use of a software like [Hamachi](https://www.vpn.net/) or manually port forwarding. But some will allow users to connect to a server hosted by the emulator developers (or dedicated fans). I'll be sure to alert accordingly. Personally I would recommend sticking to a Parsec setup as it will be easier and more consistent. But built in netplay is helpful for handheld systems where both users are intended to see different things (e.g. Advance Wars, Pokemon). 
+
+* [RetroArch](https://www.retroarch.com/) - Official servers available 
+Only supports netplay on NES, SNES, Game Boy, Game Boy Color, Master System, Genesis/Mega Drive, and a few others.
+Gameboy Advance support does exist on the gpSP core with caveats. In most cases it can only emulate the [Wireless Adapter](https://en.wikipedia.org/wiki/Game_Boy_Advance_Wireless_Adapter) which is a fraction of GBA games with multiplayer. It can emulate the Link Cable for only a couple games. (Pokemon, and Advance Wars, pretty much.)
+
+* [Project 64 Netplay](https://emulation.gametechwiki.com/index.php/Project64_Netplay) - Official servers available
+A fork of the classic Project 64 emulator with netplay support. Used by the Mario Party and Mario Golf netplay communities. 
+
+* [Dolphin](https://wiki.dolphin-emu.org/index.php?title=Netplay_Guide) - Port forwarding required
+Mixed bag usually, especially with motion control reliant games. Works on both Gamecube and Wii, Triforce support is in the works.
+
+* [Azahar](https://azahar-emu.org/) - Official servers available
+Emulates the 3DS's local connection multiplayer. Tested with Animal Crossing New Leaf with a user across the Atlantic and found no issues.
+
+* [Flycast Dojo](https://github.com/blueminder/flycast-dojo) - Official servers available
+Dreamcast netplay with a few robust options. Also used in Fightcade, see below.
+
+* [Duckstation Netplay fork](https://github.com/HeatXD/duckstation-netplay) - ?
+Playstation 1 netplay. Also used in Arkadyzja, see below.
+
+Now those are more general netplay that will work for most cases, but there are a few specialized forks of emulators and other software meant for netplaying specific games.
+
+* [Slippi](https://slippi.gg/)
+
+A Dolphin fork specialized for netplaying Super Smash Bros. Melee with rollback netcode, matchmaking, and replays.
+
+* [Fightcade](https://www.fightcade.com/)
+
+A frontend bundling together several emulators with the purpose of playing classic fighting games online through netplay. Many arcade games running in FinalBurn Neo and Flycast. Also supports NES, SNES, and Genesis. It's intended for play with fighting games but technically works for just about any game on these platforms.
+
+* [Arkadyzja](https://arkadyzja.honmaru.pl/)
+
+A frontent similar to Fightcade but built for Duckstation and Flycast.
+
+### Server Revivals
 
 ## Improvement Hacks
