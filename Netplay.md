@@ -19,18 +19,23 @@ Only supports netplay on NES, SNES, Game Boy, Game Boy Color, Master System, Gen
 Gameboy Advance support does exist on the gpSP core with caveats. In most cases it can only emulate the [Wireless Adapter](https://en.wikipedia.org/wiki/Game_Boy_Advance_Wireless_Adapter) which is a fraction of GBA games with multiplayer. It can emulate the Link Cable for only a couple games. (Pokemon, and Advance Wars, pretty much.)
 
 * [Project 64 Netplay](https://emulation.gametechwiki.com/index.php/Project64_Netplay) - Official servers available
+
 A fork of the classic Project 64 emulator with netplay support. Used by the Mario Party and Mario Golf netplay communities. 
 
 * [Dolphin](https://wiki.dolphin-emu.org/index.php?title=Netplay_Guide) - Port forwarding required
+
 Mixed bag usually, especially with motion control reliant games. Works on both Gamecube and Wii, Triforce support is in the works.
 
 * [Azahar](https://azahar-emu.org/) - Official servers available
+
 Emulates the 3DS's local connection multiplayer. Tested with Animal Crossing New Leaf with a user across the Atlantic and found no issues.
 
 * [Flycast Dojo](https://github.com/blueminder/flycast-dojo) - Official servers available
+
 Dreamcast netplay with a few robust options. Also used in Fightcade, see below.
 
 * [Duckstation Netplay fork](https://github.com/HeatXD/duckstation-netplay) - ?
+
 Playstation 1 netplay. Also used in Arkadyzja, see below.
 
 Now those are more general netplay that will work for most cases, but there are a few specialized forks of emulators and other software meant for netplaying specific games.
