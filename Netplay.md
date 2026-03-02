@@ -18,7 +18,7 @@ Many great emulators will feature built in netplay support allowing you to conne
 Only supports netplay on NES, SNES, Game Boy, Game Boy Color, Master System, Genesis/Mega Drive, and a few others.
 Gameboy Advance support does exist on the gpSP core with caveats. In most cases it can only emulate the [Wireless Adapter](https://en.wikipedia.org/wiki/Game_Boy_Advance_Wireless_Adapter) which is a fraction of GBA games with multiplayer. It can emulate the Link Cable for only a couple games. (Pokemon, and Advance Wars, pretty much.)
 
-* [Project 64 Netplay](https://emulation.gametechwiki.com/index.php/Project64_Netplay) - Official servers available
+* [Project 64 Netplay](https://www.play64.com/netplay-plugin/) - Official servers available
 
 A fork of the classic Project 64 emulator with netplay support. Used by the Mario Party and Mario Golf netplay communities. 
 
