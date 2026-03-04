@@ -24,7 +24,7 @@ A fork of the classic Project 64 emulator with netplay support. Used by the Mari
 
 * [Dolphin](https://wiki.dolphin-emu.org/index.php?title=Netplay_Guide) - Port forwarding required
 
-Mixed bag usually, especially with motion control reliant games. Works on both Gamecube and Wii, Triforce support is in the works.
+Mixed bag. Works best when both players are on ethernet. Works on both Gamecube and Wii, Triforce support is in the works.
 
 * [Azahar](https://azahar-emu.org/) - Official servers available
 
@@ -79,7 +79,7 @@ No 3DS emulators currently support connecting to Level256.
 
 * [RPCN](https://wiki.rpcs3.net/index.php?title=Help:Netplay) ([compatibility](https://wiki.rpcs3.net/index.php?title=RPCN_Compatibility_List)) - PS3
 
-A service built into RPCS3 allowing p2p online multiplayer to work.
+A service built into RPCS3 allowing p2p online multiplayer to work. Some games will require an extra setup process if the game has fan servers, while P2P reliant games (e.g. Minecraft) will work with no extra hassle.
 
 * [LBP Beacon](https://www.lbpunion.com/) - PS3, PSVita
 
