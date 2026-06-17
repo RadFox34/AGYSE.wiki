@@ -52,6 +52,12 @@ A hack for Earthbound which features a completely new story and a much higher di
 
 A full length hack of Super Mario World featuring four worlds and 53 brand new levels and an absolutely lovely visual style.
 
+* [SM64 Last Impact](https://romhacking.com/hack/sm64-last-impact)
+
+A full length Super Mario 64 hack featuring tons of brand new levels and stars. A ton of aspects about Mario 64 were completely reprogrammed in Assembly to allow for all sorts of new power ups, gimmicks, enemies, and more!
+
+* [B3313](https://romhacking.com/hack/b3313-super-mario-64-internal-plexus)
+
 
 
 ### Randomizers
