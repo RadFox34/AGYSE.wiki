@@ -74,6 +74,14 @@ A fork of the classic Universal Pokemon Randomizer. Allows randomization capabil
 
 A randomizer for Final Fantasy 6 that reformats the game to be much more open ended. Your goal is to find all the different characters and espers hiding across the game's massive world. It even has a built in tracker in the pause menu to keep track of what areas are accessible with the characters you obtained!
 
+* [Ocarina of Time Randomizer](https://ootrandomizer.com/)
+
+A randomizer for The Legend of Zelda: Ocarina of Time featuring a huge suite of options to customize your run nicely.
+
+* [Samus.Link](https://samus.link/)
+
+A crossover randomizer between Super Metroid and The Legend of Zelda: A Link to the Past. Both games worlds are combined into one, as sometimes going through a door in Super Metroid will thrust you into the world of Hyrule. And entering a harmless house suddenly brings you into the depths of Norfair. Items for either game can be found anywhere in both worlds fully testing your knowledge of both classics at the same time.
+
 
 
 ### Archipelago
