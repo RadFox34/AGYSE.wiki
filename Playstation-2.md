@@ -27,3 +27,5 @@ This game would also receive a full remaster on the PS4. Also a good way to play
 * 💎 God Hand ([gameplay](https://www.youtube.com/watch?v=SiPhunoOork))
 
 A game with an incredibly goofy sense of humor and incredibly deep combat. Looking at other budding action games at the time (Devil May Cry, God of War) and asking "what if there were no weapons at all?". God Hand was their answer, delivering a game with a strong fluid fistfighting combat. Getting directly into the enemy's face and beating them to a pulp. Then even blasting them off across the room as a combo finisher! Incredibly stupid and funny abilities like kicking the enemy in the balls, throwing a huge baseball through a line of foes, or kicking a guy way off into distant space. This game is punishing and doesn't mess around with the player, but it remains incredibly memorable as one of the coolest and funniest action games you'll ever play.
+
+* 💎 Gitaroo Man ([gameplay](https://www.youtube.com/watch?v=i7MCB9SBqUQ))
