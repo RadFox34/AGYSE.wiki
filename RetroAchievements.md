@@ -10,7 +10,7 @@ See Retroarch page for more details.
 
 * [PPSSPP](https://www.ppsspp.org/) - PSP
 
-* [Dolphin](https://dolphin-emu.org/) - Gamecube (Wii support for RA is not available yet)
+* [Dolphin](https://dolphin-emu.org/) - Gamecube, Wii
 
 * [Flycast](https://github.com/flyinghead/flycast) - Dreamcast, Naomi (Arcade)
 
