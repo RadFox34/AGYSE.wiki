@@ -14,7 +14,7 @@ While it wasn't really the first FPS, it felt like the first one to truly get it
 
 This game would get a [Steam release](https://store.steampowered.com/app/2280/DOOM__DOOM_II/) including Doom, Doom II, and several extra games and a ton of additional bonus campaigns! This release is also available on all modern consoles.
 
-There are also many, many fanmade source ports for Doom. The best one to recommend is (ZDoom)[https://zdoom.org/downloads] which allows a lot of special customization like full mouselook and more modern feeling movement. Also an easy way to play any of the hundreds of fangames and custom levels that interest you.
+There are also many, many fanmade source ports for Doom. The best one to recommend is [ZDoom](https://zdoom.org/downloads) which allows a lot of special customization like full mouselook and more modern feeling movement. Also an easy way to play any of the hundreds of fangames and custom levels that interest you.
 
 * ⭐ Quake ([gameplay](https://www.youtube.com/watch?v=J7GagGXXUtI))
 
