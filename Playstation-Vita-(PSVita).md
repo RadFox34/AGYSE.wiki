@@ -28,3 +28,10 @@ This game would receive a rerelease on all modern platforms. I would recommend s
 An absolute visual treat for the eyes. In this game you have the powers to shift your gravity pull in any direction and you can explore a whole city and fight enemies in inventive ways. The storytelling in this game is admittedly strange and confusing, but the gameplay is top notch. Featuring some of the most well designed gravity manipulation gameplay I've ever seen in a game. (That sounds weird and niche, but I've seen a lot of games try to do the same thing but nowhere near as well.) 
 
 This game would receive a remaster on PS4 with colorful improved graphics, and improved controls. An ideal way to play, although physical copies are extremely rare and you're best buying it digital.
+
+
+* Danganronpa: Trigger Happy Havoc ([gameplay](https://www.youtube.com/watch?v=j6U2iVemgSo))
+
+A murder mystery classic that puts you in a class of chaotic strange students, a wacky mascot pulling the strings, and a huge overarching mystery of the truth behind Hope's Peak Academy. All the characters you meet here are all lovable in their own weird little ways. Mysteries unfold in constantly surprising ways, you never know what the next chapter of the story is possibly going to pull on you. The actual process of deconstructing a murder scene and piecing together how it all went down, then figuring who among all of the students committed the killing blow is a masterfully strung together process with writing that truly pulls you into the game's world. Worth playing the entire series if you're a huge fan of murder mystery and/or social deduction stories.
+
+The PSVita release is an expanded version of the Japan only PSP original with an entire new postgame mode and fun unlockables. This version would later be ported to PC, Switch, PS4, and Xbox One functioning identically to how it did on Vita. The PC version also features full mouse and keyboard support.
