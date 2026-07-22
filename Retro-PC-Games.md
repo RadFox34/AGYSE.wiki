@@ -30,4 +30,4 @@ Also I feel it's worth bringing up, Sven Co-op is a multiplayer mod for Half-Lif
 
 * ⭐ Half-Life 2 ([gameplay](https://www.youtube.com/watch?v=OUnR0ZCwSLk))
 
-* ⭐ Myst ([gameplay]https://www.youtube.com/watch?v=d9kQRRJxqKk))
+* ⭐ Myst ([gameplay](https://www.youtube.com/watch?v=d9kQRRJxqKk))
